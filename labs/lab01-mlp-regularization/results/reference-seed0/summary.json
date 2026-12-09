@@ -1,0 +1,79 @@
+{
+  "dataset": "scikit-learn Digits",
+  "split_counts": {
+    "train": 1257,
+    "validation": 270,
+    "test": 270
+  },
+  "selection": "Minimum validation cross-entropy. Ties go to the earlier epoch.",
+  "settings": {
+    "seed": 0,
+    "epochs": 60,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "hidden_sizes": [
+      128,
+      64
+    ],
+    "optimizer": "Adam",
+    "device": "cpu",
+    "threads": 1
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Darwin",
+    "architecture": "arm64",
+    "torch": "2.15.0",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2"
+  },
+  "started_at_utc": "2026-12-09T15:08:04.510047+00:00",
+  "training_and_evaluation_seconds": 1.641,
+  "variants": {
+    "baseline": {
+      "dropout": 0.0,
+      "selected_epoch": 60,
+      "train": {
+        "loss": 0.013415178284049034,
+        "accuracy": 0.9984089101034208,
+        "correct": 1255,
+        "total": 1257
+      },
+      "validation": {
+        "loss": 0.06485022604465485,
+        "accuracy": 0.9814814814814815,
+        "correct": 265,
+        "total": 270
+      },
+      "test": {
+        "loss": 0.1097731739282608,
+        "accuracy": 0.9740740740740741,
+        "correct": 263,
+        "total": 270
+      }
+    },
+    "dropout": {
+      "dropout": 0.35,
+      "selected_epoch": 60,
+      "train": {
+        "loss": 0.020380454137921333,
+        "accuracy": 0.9960222752585521,
+        "correct": 1252,
+        "total": 1257
+      },
+      "validation": {
+        "loss": 0.06236998364329338,
+        "accuracy": 0.9777777777777777,
+        "correct": 264,
+        "total": 270
+      },
+      "test": {
+        "loss": 0.0814090445637703,
+        "accuracy": 0.9740740740740741,
+        "correct": 263,
+        "total": 270
+      }
+    }
+  }
+}
